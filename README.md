@@ -54,4 +54,13 @@
 ![1](/wm_yanglao_shequ_7.jpg)<br/>
 ![1](/wm_yanglao_shequ_8.jpg)<br/>
 ![1](/wm_yanglao_shequ_9.jpg)<br/>
-![1](/wm_yanglao_shequ_10.jpg)<br/>
+![1](/wm_yanglao_shequ_10.jpg)<br/><br/>
+
+
+> [!NOTE]
+> 如果您对此项目感兴趣，可在淘宝平台上购买  [淘宝链接](https://item.taobao.com/item.htm?id=1037472564675&mi_id=0000i18kp-raGpzmItQX_8srKaj73wp37jFbP-Ed3hKlGZM&spm=a21xtw.29978518.0.0&xxc=shop)
+<br/><br/>
+
+
+
+
